@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Enter Code</title>
+</head>
+
+<body style="text-align:center;margin-top:100px;font-family:Arial">
+
+<h2>Enter Secret Code</h2>
+
+<input type="password" id="code" placeholder="Enter code">
+
+<br><br>
+
+<button onclick="checkCode()">Open Card</button>
+
+<script>
+
+function checkCode(){
+
+var code = document.getElementById("code").value;
+
+if(code === "blahblahblah"){
+window.location.href = "card.html";
+}
+
+else{
+alert("Wrong code!");
+}
+
+}
+
+</script>
+
+</body>
+</html>
